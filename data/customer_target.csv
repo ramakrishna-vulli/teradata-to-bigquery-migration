@@ -1,0 +1,6 @@
+customer_id,customer_name,email,account_balance,created_date
+1001,Ravi Kumar,ravi.kumar@example.com,25000.50,2026-01-15
+1002,Anita Sharma,anita.sharma@example.com,18500.00,2026-02-10
+1003,John Smith,john.smith@example.com,42000.75,2026-03-05
+1004,Priya Reddy,priya.reddy@example.com,15750.25,2026-03-18
+1005,Michael Brown,michael.brown@example.com,32500.00,2026-04-02

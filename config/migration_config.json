@@ -1,0 +1,81 @@
+{
+  "project_name": "Teradata to BigQuery Migration Simulator",
+  "source_platform": "Teradata",
+  "target_platform": "BigQuery",
+  "source_database": "RETAIL_DB",
+  "target_dataset": "retail_migration",
+  "tables": [
+    {
+      "source_table": "CUSTOMER",
+      "target_table": "customer",
+      "columns": [
+        {
+          "source_name": "CUSTOMER_ID",
+          "source_type": "INTEGER",
+          "target_name": "customer_id",
+          "target_type": "INT64"
+        },
+        {
+          "source_name": "CUSTOMER_NAME",
+          "source_type": "VARCHAR(100)",
+          "target_name": "customer_name",
+          "target_type": "STRING"
+        },
+        {
+          "source_name": "EMAIL",
+          "source_type": "VARCHAR(150)",
+          "target_name": "email",
+          "target_type": "STRING"
+        },
+        {
+          "source_name": "ACCOUNT_BALANCE",
+          "source_type": "DECIMAL(18,2)",
+          "target_name": "account_balance",
+          "target_type": "NUMERIC"
+        },
+        {
+          "source_name": "CREATED_DATE",
+          "source_type": "DATE",
+          "target_name": "created_date",
+          "target_type": "DATE"
+        }
+      ]
+    },
+    {
+      "source_table": "TRANSACTION",
+      "target_table": "transaction",
+      "columns": [
+        {
+          "source_name": "TRANSACTION_ID",
+          "source_type": "BIGINT",
+          "target_name": "transaction_id",
+          "target_type": "INT64"
+        },
+        {
+          "source_name": "CUSTOMER_ID",
+          "source_type": "INTEGER",
+          "target_name": "customer_id",
+          "target_type": "INT64"
+        },
+        {
+          "source_name": "TRANSACTION_AMOUNT",
+          "source_type": "DECIMAL(18,2)",
+          "target_name": "transaction_amount",
+          "target_type": "NUMERIC"
+        },
+        {
+          "source_name": "TRANSACTION_DATE",
+          "source_type": "DATE",
+          "target_name": "transaction_date",
+          "target_type": "DATE"
+        },
+        {
+          "source_name": "TRANSACTION_TS",
+          "source_type": "TIMESTAMP(6)",
+          "target_name": "transaction_ts",
+          "target_type": "TIMESTAMP"
+        }
+      ]
+    }
+  ]
+}
